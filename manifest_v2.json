@@ -74,6 +74,12 @@
     }
   },
   "ext": {
+    "i18n": {
+      "en": {
+        "name": "ZOOM DIAL MIRROR",
+        "description": "**Zoomed dial · Mirror edition**\n\nIt's called the mirror edition because my original actually points toward the bottom right. This release is the mirrored version, a more sensible way of viewing suggested by group members. Thanks to my Xiaohongshu (RedNote) group members for the valuable suggestion. This is the first non-digital analog face I've tried to make.\n\n**Saving power is this face's only goal.** We removed almost all information other than the time scale, including battery, steps, heart rate and so on.\n\nWhat we want to explore is: keeping only one scale for time, a pure black background, no extra light at all. OK, that's enough showing off. I meant to release it a bit later, but friends in the group wanted to use it sooner, so...\n\nNext there's a derivative face based on this one, very flashy, using a green light-grating ring effect. But honestly, I still like this free work.\n\n## This update\n\n- AOD redone, with brighter ticks and numbers\n- Added Xiaomi Smart Band 9, REDMI Watch 5 / 6\n\n## Supported devices\n\n- Xiaomi Smart Band 9\n- Xiaomi Smart Band 10 / 11 (incl. NFC)\n- Xiaomi Smart Band 9 Pro / 10 Pro\n- REDMI Watch 5 / 6\n\nFollow me on Xiaohongshu (RedNote) **@叫我Brin就好**; we drop redemption codes for paid faces every month."
+      }
+    },
     "enableAstroBoxCreatorFeatures": true
   }
 }
